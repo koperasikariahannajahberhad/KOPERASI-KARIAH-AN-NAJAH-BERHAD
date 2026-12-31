@@ -506,87 +506,47 @@
                     </div>
                 </div>
 
-                <!-- Right Column: Interactive Registration Form -->
+                <!-- Right Column: Google Form Card -->
                 <div class="lg:col-span-7">
-                    <div class="bg-white text-gray-800 rounded-3xl p-6 sm:p-10 shadow-2xl">
-                        <div class="flex items-center justify-between mb-6 pb-4 border-b border-gray-100">
-                            <div>
-                                <h3 class="font-heading text-2xl font-bold text-emeraldCustom-950">Borang Permohonan Ahli</h3>
-                                <p class="text-xs sm:text-sm text-gray-500 mt-1">Sila lengkapkan maklumat di bawah dengan tepat.</p>
+                    <div class="bg-white text-gray-800 rounded-3xl p-8 sm:p-12 shadow-2xl text-center flex flex-col justify-center h-full">
+                        <div class="w-20 h-20 mx-auto rounded-2xl bg-emeraldCustom-50 border border-emeraldCustom-200 text-emeraldCustom-800 flex items-center justify-center text-4xl shadow-sm mb-6">
+                            <i class="fa-solid fa-file-signature"></i>
+                        </div>
+                        <h3 class="font-heading text-2xl sm:text-3xl font-bold text-emeraldCustom-950 mb-3">
+                            Borang Permohonan Ahli
+                        </h3>
+                        <p class="text-gray-600 text-sm sm:text-base max-w-md mx-auto leading-relaxed mb-8">
+                            Pendaftaran keahlian dibuka secara dalam talian melalui <strong>Google Forms</strong> rasmi Koperasi Kariah An Najah Berhad.
+                        </p>
+
+                        <!-- Quick Steps -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8 text-left">
+                            <div class="p-4 rounded-2xl bg-gray-50 border border-gray-100">
+                                <span class="inline-flex w-7 h-7 rounded-full bg-emeraldCustom-800 text-goldCustom-400 font-bold text-xs items-center justify-center mb-2">1</span>
+                                <p class="font-bold text-xs text-emeraldCustom-950">Isi Borang</p>
+                                <p class="text-[11px] text-gray-500 mt-0.5">Lengkapkan maklumat peribadi dengan tepat.</p>
                             </div>
-                            <span class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-semibold">
-                                <i class="fa-solid fa-flask"></i> Mod Demo
-                            </span>
+                            <div class="p-4 rounded-2xl bg-gray-50 border border-gray-100">
+                                <span class="inline-flex w-7 h-7 rounded-full bg-emeraldCustom-800 text-goldCustom-400 font-bold text-xs items-center justify-center mb-2">2</span>
+                                <p class="font-bold text-xs text-emeraldCustom-950">Bayar & Lampirkan</p>
+                                <p class="text-[11px] text-gray-500 mt-0.5">Fi Masuk RM50 & Modal Syer min. RM100.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-gray-50 border border-gray-100">
+                                <span class="inline-flex w-7 h-7 rounded-full bg-emeraldCustom-800 text-goldCustom-400 font-bold text-xs items-center justify-center mb-2">3</span>
+                                <p class="font-bold text-xs text-emeraldCustom-950">Semakan ALK</p>
+                                <p class="text-[11px] text-gray-500 mt-0.5">Pengesahan akan dimaklumkan melalui e-mel.</p>
+                            </div>
                         </div>
 
-                        <!-- Confirmation Message Banner (Hidden initially) -->
-                        <div id="form-success" class="hidden mb-6 p-5 rounded-2xl bg-emeraldCustom-50 border border-emeraldCustom-300 text-emeraldCustom-900 animate-fade-in-up">
-                            <div class="flex items-start gap-3">
-                                <div class="w-8 h-8 rounded-full bg-emeraldCustom-600 text-white flex items-center justify-center flex-shrink-0">
-                                    <i class="fa-solid fa-check"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-heading font-bold text-base">Terima kasih! Permohonan anda telah diterima.</h4>
-                                    <p class="text-sm mt-1 text-emeraldCustom-800">
-                                        Pegawai keahlian kami akan menyemak butiran anda bagi <span id="confirm-name" class="font-bold"></span> dan menghubungi anda melalui telefon/e-mel dalam tempoh 3 hari bekerja.
-                                    </p>
-                                    <p class="text-xs mt-2 text-emeraldCustom-700 italic">
-                                        Nota: Ini adalah borang demo. Data tidak dihantar ke pelayan luar dan boleh disambungkan ke Google Forms apabila laman dilancarkan.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
+                        <!-- Google Form CTA Button -->
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSctNVXaawllEP2olXdzMCbO4VnxVqJ8eZFo8H2qCyTlzZX4Tw/viewform?usp=preview" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto mx-auto px-10 py-4 rounded-xl bg-emeraldCustom-800 hover:bg-emeraldCustom-900 text-white font-heading font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition transform hover:-translate-y-0.5 inline-flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Isi Borang Permohonan (Google Forms)
+                        </a>
 
-                        <!-- Form -->
-                        <form id="membership-form" class="space-y-5" novalidate>
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                                <!-- Full Name -->
-                                <div class="sm:col-span-2">
-                                    <label for="fullName" class="block text-sm font-semibold text-gray-700 mb-1.5">Nama Penuh (Seperti dalam MyKad) <span class="text-red-500">*</span></label>
-                                    <input type="text" id="fullName" name="fullName" required placeholder="Contoh: Ahmad bin Abdullah" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-emeraldCustom-600 focus:border-emeraldCustom-600 outline-none text-sm transition">
-                                    <p class="error-msg text-red-600 text-xs mt-1 hidden">Sila masukkan nama penuh anda.</p>
-                                </div>
-
-                                <!-- IC Number -->
-                                <div>
-                                    <label for="icNumber" class="block text-sm font-semibold text-gray-700 mb-1.5">No. Kad Pengenalan <span class="text-red-500">*</span></label>
-                                    <input type="text" id="icNumber" name="icNumber" required placeholder="Contoh: 850101-10-5432" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-emeraldCustom-600 focus:border-emeraldCustom-600 outline-none text-sm transition">
-                                    <p class="error-msg text-red-600 text-xs mt-1 hidden">Sila masukkan nombor Kad Pengenalan yang sah.</p>
-                                </div>
-
-                                <!-- Phone Number -->
-                                <div>
-                                    <label for="phone" class="block text-sm font-semibold text-gray-700 mb-1.5">No. Telefon (WhatsApp) <span class="text-red-500">*</span></label>
-                                    <input type="tel" id="phone" name="phone" required placeholder="Contoh: 012-3456789" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-emeraldCustom-600 focus:border-emeraldCustom-600 outline-none text-sm transition">
-                                    <p class="error-msg text-red-600 text-xs mt-1 hidden">Sila masukkan nombor telefon yang sah.</p>
-                                </div>
-
-                                <!-- Email -->
-                                <div class="sm:col-span-2">
-                                    <label for="email" class="block text-sm font-semibold text-gray-700 mb-1.5">Alamat E-mel <span class="text-red-500">*</span></label>
-                                    <input type="email" id="email" name="email" required placeholder="Contoh: ahmad@email.com" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-emeraldCustom-600 focus:border-emeraldCustom-600 outline-none text-sm transition">
-                                    <p class="error-msg text-red-600 text-xs mt-1 hidden">Sila masukkan alamat e-mel yang sah.</p>
-                                </div>
-
-                                <!-- Address -->
-                                <div class="sm:col-span-2">
-                                    <label for="address" class="block text-sm font-semibold text-gray-700 mb-1.5">Alamat Kediaman <span class="text-red-500">*</span></label>
-                                    <textarea id="address" name="address" rows="3" required placeholder="No. Rumah, Jalan, Taman/Kampung, Poskod, Bandar, Negeri" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-emeraldCustom-600 focus:border-emeraldCustom-600 outline-none text-sm transition resize-none"></textarea>
-                                    <p class="error-msg text-red-600 text-xs mt-1 hidden">Sila masukkan alamat kediaman anda.</p>
-                                </div>
-                            </div>
-
-                            <!-- Agreement Notice -->
-                            <div class="p-3.5 rounded-xl bg-gray-50 border border-gray-200 text-xs text-gray-600 flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-info text-emeraldCustom-700 mt-0.5"></i>
-                                <span>Ini adalah <strong>borang demo</strong> untuk tujuan paparan. Untuk kegunaan sebenar, borang ini boleh dipautkan terus ke <strong>Google Forms</strong> rasmi koperasi.</span>
-                            </div>
-
-                            <!-- Submit Button -->
-                            <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-emeraldCustom-800 hover:bg-emeraldCustom-900 text-white font-heading font-bold text-sm sm:text-base shadow-md hover:shadow-lg transition flex items-center justify-center gap-2">
-                                <i class="fa-solid fa-paper-plane"></i> Hantar Permohonan Keahlian
-                            </button>
-                        </form>
+                        <p class="text-xs text-gray-500 mt-5">
+                            <i class="fa-solid fa-shield-halved text-emeraldCustom-700 mr-1"></i>
+                            Maklumat anda disimpan secara selamat dan hanya digunakan untuk urusan keahlian koperasi.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -797,44 +757,7 @@
             });
         });
 
-        // Interactive Membership Form Validation & Submission
-        const form = document.getElementById('membership-form');
-        const successBox = document.getElementById('form-success');
-        const confirmName = document.getElementById('confirm-name');
-
-        form.addEventListener('submit', function (e) {
-            e.preventDefault();
-            let isValid = true;
-
-            const fields = [
-                { id: 'fullName', check: val => val.trim().length >= 3 },
-                { id: 'icNumber', check: val => val.replace(/\D/g, '').length >= 12 },
-                { id: 'phone', check: val => val.replace(/\D/g, '').length >= 9 },
-                { id: 'email', check: val => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val.trim()) },
-                { id: 'address', check: val => val.trim().length >= 8 }
-            ];
-
-            fields.forEach(field => {
-                const input = document.getElementById(field.id);
-                const errorMsg = input.parentElement.querySelector('.error-msg');
-                if (!field.check(input.value)) {
-                    isValid = false;
-                    input.classList.add('border-red-500', 'ring-1', 'ring-red-500');
-                    errorMsg.classList.remove('hidden');
-                } else {
-                    input.classList.remove('border-red-500', 'ring-1', 'ring-red-500');
-                    errorMsg.classList.add('hidden');
-                }
-            });
-
-            if (isValid) {
-                confirmName.textContent = document.getElementById('fullName').value.trim();
-                successBox.classList.remove('hidden');
-                form.reset();
-                // Scroll smoothly to the confirmation banner
-                successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            }
-        });
+        
     </script>
 </body>
 </html>

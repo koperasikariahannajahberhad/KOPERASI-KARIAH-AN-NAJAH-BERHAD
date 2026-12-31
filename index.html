@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koperasi Kariah An Najah Berhad | Membina Ekonomi Ummah Bersama</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Montserrat & Open Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        heading: ['Montserrat', 'sans-serif'],
+                        body: ['Open Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        emeraldCustom: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                            950: '#022c22',
+                        },
+                        goldCustom: {
+                            100: '#fef3c7',
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#d4af37',
+                            600: '#b8941f',
+                            700: '#927214',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: #1f2937;
+            background-color: #f9fafb;
+        }
+        h1, h2, h3, h4, h5, h6, .font-heading {
+            font-family: 'Montserrat', sans-serif;
+        }
+        /* Subtle geometric Islamic-inspired pattern overlay */
+        .hero-pattern {
+            background-color: #064e3b;
+            background-image: radial-gradient(rgba(212, 175, 55, 0.14) 1px, transparent 1px), radial-gradient(rgba(255, 255, 255, 0.06) 1px, #064e3b 1px);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+        }
+        /* Smooth hover elevation */
+        .card-hover {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 18px 30px -10px rgba(6, 78, 59, 0.15);
+        }
+        /* Fade-in animation for notifications */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 0.35s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-emerald-900/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo & Brand Name -->
+                <a href="#utama" class="flex items-center space-x-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-emeraldCustom-800 to-emeraldCustom-950 flex items-center justify-center shadow-md border border-goldCustom-500/40 group-hover:scale-105 transition-transform">
+                        <!-- Custom Islamic Star & Mosque Emblem SVG -->
+                        <svg class="w-6 h-6 text-goldCustom-400" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2L14.5 7.5L20 8L16 12L17.5 17.5L12 14.5L6.5 17.5L8 12L4 8L9.5 7.5L12 2Z" opacity="0.25"/>
+                            <path d="M12 3c-2.5 2.5-5 4.8-5 8v7h3v-4c0-1.1.9-2 2-2s2 .9 2 2v4h3v-7c0-3.2-2.5-5.5-5-8zm0 2.8c1.5 1.8 3 3.4 3 5.2v5h-.2v-2c0-2.1-1.7-3.8-3.8-3.8s-3.8 1.7-3.8 3.8v2H7v-5c0-1.8 1.5-3.4 3-5.2l1-1.2 1 1.2z"/>
+                            <path d="M4 19h16v2H4z"/>
+                        </svg>
+                    </div>
+                    <div class="leading-tight">
+                        <span class="block font-heading font-extrabold text-emeraldCustom-900 text-sm sm:text-base tracking-tight">KOPERASI KARIAH</span>
+                        <span class="block font-heading font-bold text-goldCustom-600 text-xs sm:text-sm tracking-wide">AN NAJAH BERHAD</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-1">
+                    <a href="#utama" class="px-3 py-2 rounded-lg text-sm font-semibold text-gray-700 hover:text-emeraldCustom-800 hover:bg-emeraldCustom-50 transition">Utama</a>
+                    <a href="#tentang-kami" class="px-3 py-2 rounded-lg text-sm font-semibold text-gray-700 hover:text-emeraldCustom-800 hover:bg-emeraldCustom-50 transition">Tentang Kami</a>
+                    <a href="#perkhidmatan" class="px-3 py-2 rounded-lg text-sm font-semibold text-gray-700 hover:text-emeraldCustom-800 hover:bg-emeraldCustom-50 transition">Perkhidmatan</a>
+                    <a href="#keahlian" class="px-3 py-2 rounded-lg text-sm font-semibold text-gray-700 hover:text-emeraldCustom-800 hover:bg-emeraldCustom-50 transition">Keahlian</a>
+                    <a href="#berita" class="px-3 py-2 rounded-lg text-sm font-semibold text-gray-700 hover:text-emeraldCustom-800 hover:bg-emeraldCustom-50 transition">Berita & Galeri</a>
+                    <a href="#hubungi" class="px-3 py-2 rounded-lg text-sm font-semibold text-gray-700 hover:text-emeraldCustom-800 hover:bg-emeraldCustom-50 transition">Hubungi</a>
+                    <a href="#keahlian" class="ml-3 px-5 py-2.5 rounded-xl bg-emeraldCustom-800 text-white text-sm font-bold hover:bg-emeraldCustom-900 shadow-sm hover:shadow transition border border-emeraldCustom-700">
+                        Daftar Ahli
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Buka Menu" class="lg:hidden p-2.5 rounded-xl text-emeraldCustom-900 hover:bg-emeraldCustom-50 focus:outline-none focus:ring-2 focus:ring-emeraldCustom-600 transition">
+                    <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 shadow-lg">
+            <div class="px-4 pt-3 pb-5 space-y-1.5">
+                <a href="#utama" class="mobile-link block px-4 py-3 rounded-xl text-sm font-semibold text-gray-800 hover:bg-emeraldCustom-50 hover:text-emeraldCustom-900">Utama</a>
+                <a href="#tentang-kami" class="mobile-link block px-4 py-3 rounded-xl text-sm font-semibold text-gray-800 hover:bg-emeraldCustom-50 hover:text-emeraldCustom-900">Tentang Kami</a>
+                <a href="#perkhidmatan" class="mobile-link block px-4 py-3 rounded-xl text-sm font-semibold text-gray-800 hover:bg-emeraldCustom-50 hover:text-emeraldCustom-900">Perkhidmatan & Produk</a>
+                <a href="#keahlian" class="mobile-link block px-4 py-3 rounded-xl text-sm font-semibold text-gray-800 hover:bg-emeraldCustom-50 hover:text-emeraldCustom-900">Keahlian</a>
+                <a href="#berita" class="mobile-link block px-4 py-3 rounded-xl text-sm font-semibold text-gray-800 hover:bg-emeraldCustom-50 hover:text-emeraldCustom-900">Berita & Galeri</a>
+                <a href="#hubungi" class="mobile-link block px-4 py-3 rounded-xl text-sm font-semibold text-gray-800 hover:bg-emeraldCustom-50 hover:text-emeraldCustom-900">Hubungi Kami</a>
+                <div class="pt-2">
+                    <a href="#keahlian" class="mobile-link block w-full text-center px-5 py-3 rounded-xl bg-emeraldCustom-800 text-white text-sm font-bold shadow">
+                        Daftar Sebagai Ahli
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 1. UTAMA (HERO BANNER) ==================== -->
+    <section id="utama" class="hero-pattern relative text-white overflow-hidden">
+        <!-- Decorative Gold Accent Blur -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-goldCustom-500/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-emeraldCustom-600/25 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32 relative z-10">
+            <div class="max-w-3xl mx-auto text-center">
+                <!-- Badge -->
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-goldCustom-400/40 text-goldCustom-300 text-xs sm:text-sm font-semibold mb-6 tracking-wide">
+                    <i class="fa-solid fa-star text-xs"></i> Koperasi Berdaftar Suruhanjaya Koperasi Malaysia (SKM)
+                </span>
+                
+                <!-- Main Title -->
+                <h1 class="font-heading text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-5">
+                    Koperasi Kariah <span class="text-goldCustom-400">An Najah</span> Berhad
+                </h1>
+                
+                <!-- Tagline -->
+                <p class="text-lg sm:text-2xl font-medium text-emeraldCustom-100 mb-10 tracking-wide">
+                    "Membina Ekonomi Ummah Bersama"
+                </p>
+                
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#keahlian" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-goldCustom-500 hover:bg-goldCustom-400 text-emeraldCustom-950 font-heading font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-user-plus"></i> Daftar Ahli
+                    </a>
+                    <a href="#perkhidmatan" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/30 text-white font-heading font-bold text-sm sm:text-base transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-briefcase"></i> Perkhidmatan Kami
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Subtle Bottom Curve -->
+        <div class="w-full overflow-hidden leading-none">
+            <svg viewBox="0 0 1440 70" class="w-full h-10 sm:h-14 fill-white" preserveAspectRatio="none">
+                <path d="M0,40 C360,80 1080,0 1440,40 L1440,70 L0,70 Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Welcoming Message from Pengerusi -->
+    <section class="bg-white py-12 sm:py-16">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-emeraldCustom-50/70 border border-emeraldCustom-100 rounded-3xl p-6 sm:p-10 shadow-sm flex flex-col md:flex-row items-center gap-8">
+                <div class="flex-shrink-0">
+                    <div class="w-28 h-28 sm:w-36 sm:h-36 rounded-2xl bg-gradient-to-br from-emeraldCustom-800 to-emeraldCustom-900 p-1 shadow-md">
+                        <img src="https://placehold.co/300x300/064e3b/fcd34d?text=Pengerusi" alt="Pengerusi Koperasi Kariah An Najah Berhad" onerror="this.src='https://placehold.co/300x300/064e3b/ffffff?text=ALK'" class="w-full h-full object-cover rounded-xl">
+                    </div>
+                </div>
+                <div class="text-center md:text-left">
+                    <div class="inline-flex items-center gap-2 text-emeraldCustom-800 font-bold text-xs uppercase tracking-widest mb-2">
+                        <span class="w-6 h-0.5 bg-goldCustom-500 inline-block"></span> Perutusan Pengerusi
+                    </div>
+                    <h2 class="font-heading text-xl sm:text-2xl font-bold text-emeraldCustom-950 mb-3">
+                        Assalamualaikum Warahmatullahi Wabarakatuh
+                    </h2>
+                    <p class="text-gray-700 leading-relaxed text-sm sm:text-base mb-4">
+                        Selamat datang ke laman web rasmi <strong>Koperasi Kariah An Najah Berhad</strong>. Koperasi ini ditubuhkan sebagai wadah untuk menyatukan kekuatan ekonomi ahli kariah berlandaskan prinsip syariah, ketelusan, dan semangat tolong-menolong. Bersama-sama, kita mampu membangunkan kebajikan masyarakat serta menjana pulangan yang mampan dan berkat untuk generasi masa hadapan.
+                    </p>
+                    <div>
+                        <p class="font-heading font-bold text-emeraldCustom-900 text-sm">Tuan Haji Ahmad bin Abdullah</p>
+                        <p class="text-xs text-gray-500 font-medium">Pengerusi, Koperasi Kariah An Najah Berhad</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 2. TENTANG KAMI (ABOUT US) ==================== -->
+    <section id="tentang-kami" class="py-16 sm:py-24 bg-gray-50 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-goldCustom-600 font-bold text-xs uppercase tracking-widest">Kenali Kami</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-emeraldCustom-950 mt-2 mb-4">Tentang Kami</h2>
+                <div class="w-16 h-1 bg-goldCustom-500 mx-auto rounded-full mb-4"></div>
+                <p class="text-gray-600 text-sm sm:text-base">
+                    Memacu kemajuan ekonomi komuniti setempat melalui pengurusan koperasi yang profesional, amanah, dan patuh syariah.
+                </p>
+                <!-- SKM Registration Badge -->
+                <div class="inline-flex items-center gap-2 mt-5 px-4 py-2 rounded-xl bg-white border border-emeraldCustom-200 shadow-sm text-emeraldCustom-900 text-xs sm:text-sm font-semibold">
+                    <i class="fa-solid fa-certificate text-goldCustom-500"></i>
+                    <span>No. Pendaftaran SKM: [Masukkan No. SKM]</span>
+                </div>
+            </div>
+
+            <!-- History, Vision, Mission Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+                <!-- Sejarah -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-gray-100 card-hover">
+                    <div class="w-12 h-12 rounded-xl bg-emeraldCustom-100 text-emeraldCustom-800 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-landmark"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-emeraldCustom-950 mb-3">Sejarah Penubuhan</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Ditubuhkan atas kesedaran ahli kariah untuk memperkukuh ekonomi umat Islam setempat. Koperasi Kariah An Najah Berhad menghimpunkan tenaga dan modal komuniti bagi menjalankan aktiviti perniagaan, kebajikan, serta perkhidmatan yang memberi manfaat langsung kepada seluruh ahli.
+                    </p>
+                </div>
+
+                <!-- Visi -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-gray-100 card-hover border-t-4 border-t-goldCustom-500">
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 text-goldCustom-700 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-emeraldCustom-950 mb-3">Visi Kami</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Menjadi sebuah koperasi kariah contoh yang unggul, berdaya saing, dan berteraskan nilai Islam dalam memperkasakan ekonomi serta kesejahteraan hidup ahli menjelang tahun 2030.
+                    </p>
+                </div>
+
+                <!-- Misi -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-gray-100 card-hover">
+                    <div class="w-12 h-12 rounded-xl bg-emeraldCustom-100 text-emeraldCustom-800 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-emeraldCustom-950 mb-3">Misi Kami</h3>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emeraldCustom-600 mt-1 text-xs"></i> Menguruskan aset dan perniagaan secara telus dan profesional.</li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emeraldCustom-600 mt-1 text-xs"></i> Menyediakan perkhidmatan kebajikan dan khairat yang pantas.</li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emeraldCustom-600 mt-1 text-xs"></i> Menggalakkan budaya simpanan dan pelaburan patuh syariah.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Ahli Lembaga Koperasi (ALK) -->
+            <div class="text-center mb-10">
+                <h3 class="font-heading text-2xl sm:text-3xl font-bold text-emeraldCustom-950">Ahli Lembaga Koperasi (ALK)</h3>
+                <p class="text-gray-600 text-sm mt-2">Barisan kepimpinan yang menerajui amanah dan hala tuju koperasi.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Pengerusi -->
+                <div class="bg-white rounded-2xl p-6 text-center shadow-sm border border-gray-100 card-hover">
+                    <div class="w-28 h-28 mx-auto rounded-full overflow-hidden border-4 border-emeraldCustom-100 shadow mb-5">
+                        <img src="https://placehold.co/240x240/065f46/ffffff?text=HA" alt="Pengerusi" onerror="this.src='https://placehold.co/240x240/065f46/ffffff?text=ALK'" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-heading text-lg font-bold text-emeraldCustom-950">Tn. Hj. Ahmad bin Abdullah</h4>
+                    <span class="inline-block mt-1 px-3 py-1 rounded-full bg-goldCustom-100 text-goldCustom-700 text-xs font-bold uppercase tracking-wider">Pengerusi</span>
+                    <p class="text-gray-500 text-xs mt-3 leading-relaxed">Bertanggungjawab mempengerusikan mesyuarat serta memimpin halatuju strategik koperasi.</p>
+                </div>
+
+                <!-- Setiausaha -->
+                <div class="bg-white rounded-2xl p-6 text-center shadow-sm border border-gray-100 card-hover">
+                    <div class="w-28 h-28 mx-auto rounded-full overflow-hidden border-4 border-emeraldCustom-100 shadow mb-5">
+                        <img src="https://placehold.co/240x240/047857/ffffff?text=MS" alt="Setiausaha" onerror="this.src='https://placehold.co/240x240/047857/ffffff?text=ALK'" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-heading text-lg font-bold text-emeraldCustom-950">En. Mohd Syafiq bin Ismail</h4>
+                    <span class="inline-block mt-1 px-3 py-1 rounded-full bg-emeraldCustom-100 text-emeraldCustom-800 text-xs font-bold uppercase tracking-wider">Setiausaha</span>
+                    <p class="text-gray-500 text-xs mt-3 leading-relaxed">Menguruskan pentadbiran, rekod keahlian, surat-menyurat, dan pematuhan SKM.</p>
+                </div>
+
+                <!-- Bendahari -->
+                <div class="bg-white rounded-2xl p-6 text-center shadow-sm border border-gray-100 card-hover sm:col-span-2 lg:col-span-1">
+                    <div class="w-28 h-28 mx-auto rounded-full overflow-hidden border-4 border-emeraldCustom-100 shadow mb-5">
+                        <img src="https://placehold.co/240x240/064e3b/fcd34d?text=NH" alt="Bendahari" onerror="this.src='https://placehold.co/240x240/064e3b/ffffff?text=ALK'" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-heading text-lg font-bold text-emeraldCustom-950">Pn. Hjh. Norhana binti Yusof</h4>
+                    <span class="inline-block mt-1 px-3 py-1 rounded-full bg-emeraldCustom-100 text-emeraldCustom-800 text-xs font-bold uppercase tracking-wider">Bendahari</span>
+                    <p class="text-gray-500 text-xs mt-3 leading-relaxed">Menyelia pengurusan kewangan, perakaunan, laporan audit tahunan, dan agihan dividen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. PERKHIDMATAN & PRODUK ==================== -->
+    <section id="perkhidmatan" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-goldCustom-600 font-bold text-xs uppercase tracking-widest">Teras Aktiviti</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-emeraldCustom-950 mt-2 mb-4">Perkhidmatan & Produk</h2>
+                <div class="w-16 h-1 bg-goldCustom-500 mx-auto rounded-full mb-4"></div>
+                <p class="text-gray-600 text-sm sm:text-base">
+                    Pelbagai inisiatif ekonomi dan kebajikan yang dirangka khusus untuk memenuhi keperluan ahli dan komuniti setempat.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 card-hover flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-emeraldCustom-800 text-goldCustom-400 flex items-center justify-center text-2xl shadow-sm mb-5">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+                    <h3 class="font-heading text-lg font-bold text-emeraldCustom-950 mb-2">Tabung Khairat & Kebajikan</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed flex-grow">
+                        Bantuan kewangan segera bagi urusan pengurusan jenazah, sumbangan kesihatan, dan bantuan kecemasan untuk ahli serta keluarga.
+                    </p>
+                    <a href="#hubungi" class="mt-5 inline-flex items-center gap-1.5 text-emeraldCustom-800 font-bold text-xs hover:text-goldCustom-600 transition">
+                        Maklumat lanjut <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 card-hover flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-emeraldCustom-800 text-goldCustom-400 flex items-center justify-center text-2xl shadow-sm mb-5">
+                        <i class="fa-solid fa-store"></i>
+                    </div>
+                    <h3 class="font-heading text-lg font-bold text-emeraldCustom-950 mb-2">Kedai / Kiosk Koperasi</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed flex-grow">
+                        Membekalkan barangan keperluan harian, produk makanan halal tempatan (BMF), serta kit ibadah dengan harga istimewa untuk ahli.
+                    </p>
+                    <a href="#hubungi" class="mt-5 inline-flex items-center gap-1.5 text-emeraldCustom-800 font-bold text-xs hover:text-goldCustom-600 transition">
+                        Maklumat lanjut <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 card-hover flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-emeraldCustom-800 text-goldCustom-400 flex items-center justify-center text-2xl shadow-sm mb-5">
+                        <i class="fa-solid fa-tent"></i>
+                    </div>
+                    <h3 class="font-heading text-lg font-bold text-emeraldCustom-950 mb-2">Sewaan Aset & Khemah</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed flex-grow">
+                        Perkhidmatan sewaan khemah kanopi, kerusi, meja, dan sistem siar raya (PA System) untuk majlis kenduri, korporat, atau program komuniti.
+                    </p>
+                    <a href="#hubungi" class="mt-5 inline-flex items-center gap-1.5 text-emeraldCustom-800 font-bold text-xs hover:text-goldCustom-600 transition">
+                        Maklumat lanjut <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 card-hover flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-emeraldCustom-800 text-goldCustom-400 flex items-center justify-center text-2xl shadow-sm mb-5">
+                        <i class="fa-solid fa-mosque"></i>
+                    </div>
+                    <h3 class="font-heading text-lg font-bold text-emeraldCustom-950 mb-2">Program Wakaf & Infaq</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed flex-grow">
+                        Menyelaraskan sumbangan wakaf tunai, infaq makanan jumaat, dan dana pendidikan anak kariah secara telus serta berimpak tinggi.
+                    </p>
+                    <a href="#hubungi" class="mt-5 inline-flex items-center gap-1.5 text-emeraldCustom-800 font-bold text-xs hover:text-goldCustom-600 transition">
+                        Maklumat lanjut <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. KEAHLIAN (MEMBERSHIP) ==================== -->
+    <section id="keahlian" class="py-16 sm:py-24 bg-emeraldCustom-950 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-emeraldCustom-800/40 rounded-full blur-3xl pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-goldCustom-400 font-bold text-xs uppercase tracking-widest">Sertai Keluarga Besar Kami</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold mt-2 mb-4">Keahlian Koperasi</h2>
+                <div class="w-16 h-1 bg-goldCustom-500 mx-auto rounded-full mb-4"></div>
+                <p class="text-emeraldCustom-100 text-sm sm:text-base">
+                    Jadilah sebahagian daripada pemilik bersama Koperasi Kariah An Najah Berhad dan nikmati pelbagai manfaat eksklusif.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                <!-- Left Column: Eligibility & Fee Breakdown -->
+                <div class="lg:col-span-5 space-y-6">
+                    <!-- Eligibility Box -->
+                    <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-6">
+                        <h3 class="font-heading text-xl font-bold text-goldCustom-400 mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check"></i> Syarat Kelayakan
+                        </h3>
+                        <ul class="space-y-3 text-sm text-emeraldCustom-50">
+                            <li class="flex items-start gap-3">
+                                <span class="w-5 h-5 rounded-full bg-goldCustom-500/20 text-goldCustom-400 flex items-center justify-center flex-shrink-0 mt-0.5 text-xs">1</span>
+                                <span>Warganegara Malaysia beragama Islam.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-5 h-5 rounded-full bg-goldCustom-500/20 text-goldCustom-400 flex items-center justify-center flex-shrink-0 mt-0.5 text-xs">2</span>
+                                <span>Berumur 18 tahun ke atas dan bermastautin atau bekerja di dalam kawasan kariah.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-5 h-5 rounded-full bg-goldCustom-500/20 text-goldCustom-400 flex items-center justify-center flex-shrink-0 mt-0.5 text-xs">3</span>
+                                <span>Tidak muflis dan tiada rekod kesalahan yang menjejaskan kelayakan di bawah Akta Koperasi 1993.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Fee Breakdown Cards -->
+                    <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-6">
+                        <h3 class="font-heading text-xl font-bold text-goldCustom-400 mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-wallet"></i> Pecahan Fi & Modal
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center p-3.5 rounded-xl bg-emeraldCustom-900/70 border border-white/10">
+                                <div>
+                                    <p class="font-bold text-sm text-white">Fi Masuk</p>
+                                    <p class="text-xs text-emeraldCustom-200">Bayaran sekali sahaja semasa mendaftar</p>
+                                </div>
+                                <span class="font-heading font-extrabold text-goldCustom-400 text-lg">RM 20</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3.5 rounded-xl bg-emeraldCustom-900/70 border border-white/10">
+                                <div>
+                                    <p class="font-bold text-sm text-white">Modal Syer (Minimum)</p>
+                                    <p class="text-xs text-emeraldCustom-200">Layak menerima dividen tahunan</p>
+                                </div>
+                                <span class="font-heading font-extrabold text-goldCustom-400 text-lg">RM 100</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3.5 rounded-xl bg-emeraldCustom-900/70 border border-white/10">
+                                <div>
+                                    <p class="font-bold text-sm text-white">Modal Yuran Bulanan</p>
+                                    <p class="text-xs text-emeraldCustom-200">Simpanan bulanan ahli</p>
+                                </div>
+                                <span class="font-heading font-extrabold text-goldCustom-400 text-lg">RM 10</span>
+                            </div>
+                        </div>
+                        <p class="text-[11px] text-emeraldCustom-200 mt-4 italic">
+                            * Kadar fi dan modal di atas adalah contoh rujukan dan tertakluk kepada Undang-Undang Kecil Koperasi.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Registration Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white text-gray-800 rounded-3xl p-6 sm:p-10 shadow-2xl">
+                        <div class="flex items-center justify-between mb-6 pb-4 border-b border-gray-100">
+                            <div>
+                                <h3 class="font-heading text-2xl font-bold text-emeraldCustom-950">Borang Permohonan Ahli</h3>
+                                <p class="text-xs sm:text-sm text-gray-500 mt-1">Sila lengkapkan maklumat di bawah dengan tepat.</p>
+                            </div>
+                            <span class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-semibold">
+                                <i class="fa-solid fa-flask"></i> Mod Demo
+                            </span>
+                        </div>
+
+                        <!-- Confirmation Message Banner (Hidden initially) -->
+                        <div id="form-success" class="hidden mb-6 p-5 rounded-2xl bg-emeraldCustom-50 border border-emeraldCustom-300 text-emeraldCustom-900 animate-fade-in-up">
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-full bg-emeraldCustom-600 text-white flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-check"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-heading font-bold text-base">Terima kasih! Permohonan anda telah diterima.</h4>
+                                    <p class="text-sm mt-1 text-emeraldCustom-800">
+                                        Pegawai keahlian kami akan menyemak butiran anda bagi <span id="confirm-name" class="font-bold"></span> dan menghubungi anda melalui telefon/e-mel dalam tempoh 3 hari bekerja.
+                                    </p>
+                                    <p class="text-xs mt-2 text-emeraldCustom-700 italic">
+                                        Nota: Ini adalah borang demo. Data tidak dihantar ke pelayan luar dan boleh disambungkan ke Google Forms apabila laman dilancarkan.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Form -->
+                        <form id="membership-form" class="space-y-5" novalidate>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <!-- Full Name -->
+                                <div class="sm:col-span-2">
+                                    <label for="fullName" class="block text-sm font-semibold text-gray-700 mb-1.5">Nama Penuh (Seperti dalam MyKad) <span class="text-red-500">*</span></label>
+                                    <input type="text" id="fullName" name="fullName" required placeholder="Contoh: Ahmad bin Abdullah" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-emeraldCustom-600 focus:border-emeraldCustom-600 outline-none text-sm transition">
+                                    <p class="error-msg text-red-600 text-xs mt-1 hidden">Sila masukkan nama penuh anda.</p>
+                                </div>
+
+                                <!-- IC Number -->
+                                <div>
+                                    <label for="icNumber" class="block text-sm font-semibold text-gray-700 mb-1.5">No. Kad Pengenalan <span class="text-red-500">*</span></label>
+                                    <input type="text" id="icNumber" name="icNumber" required placeholder="Contoh: 850101-10-5432" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-emeraldCustom-600 focus:border-emeraldCustom-600 outline-none text-sm transition">
+                                    <p class="error-msg text-red-600 text-xs mt-1 hidden">Sila masukkan nombor Kad Pengenalan yang sah.</p>
+                                </div>
+
+                                <!-- Phone Number -->
+                                <div>
+                                    <label for="phone" class="block text-sm font-semibold text-gray-700 mb-1.5">No. Telefon (WhatsApp) <span class="text-red-500">*</span></label>
+                                    <input type="tel" id="phone" name="phone" required placeholder="Contoh: 012-3456789" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-emeraldCustom-600 focus:border-emeraldCustom-600 outline-none text-sm transition">
+                                    <p class="error-msg text-red-600 text-xs mt-1 hidden">Sila masukkan nombor telefon yang sah.</p>
+                                </div>
+
+                                <!-- Email -->
+                                <div class="sm:col-span-2">
+                                    <label for="email" class="block text-sm font-semibold text-gray-700 mb-1.5">Alamat E-mel <span class="text-red-500">*</span></label>
+                                    <input type="email" id="email" name="email" required placeholder="Contoh: ahmad@email.com" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-emeraldCustom-600 focus:border-emeraldCustom-600 outline-none text-sm transition">
+                                    <p class="error-msg text-red-600 text-xs mt-1 hidden">Sila masukkan alamat e-mel yang sah.</p>
+                                </div>
+
+                                <!-- Address -->
+                                <div class="sm:col-span-2">
+                                    <label for="address" class="block text-sm font-semibold text-gray-700 mb-1.5">Alamat Kediaman <span class="text-red-500">*</span></label>
+                                    <textarea id="address" name="address" rows="3" required placeholder="No. Rumah, Jalan, Taman/Kampung, Poskod, Bandar, Negeri" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-emeraldCustom-600 focus:border-emeraldCustom-600 outline-none text-sm transition resize-none"></textarea>
+                                    <p class="error-msg text-red-600 text-xs mt-1 hidden">Sila masukkan alamat kediaman anda.</p>
+                                </div>
+                            </div>
+
+                            <!-- Agreement Notice -->
+                            <div class="p-3.5 rounded-xl bg-gray-50 border border-gray-200 text-xs text-gray-600 flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-info text-emeraldCustom-700 mt-0.5"></i>
+                                <span>Ini adalah <strong>borang demo</strong> untuk tujuan paparan. Untuk kegunaan sebenar, borang ini boleh dipautkan terus ke <strong>Google Forms</strong> rasmi koperasi.</span>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-emeraldCustom-800 hover:bg-emeraldCustom-900 text-white font-heading font-bold text-sm sm:text-base shadow-md hover:shadow-lg transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-paper-plane"></i> Hantar Permohonan Keahlian
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. BERITA & GALERI ==================== -->
+    <section id="berita" class="py-16 sm:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-goldCustom-600 font-bold text-xs uppercase tracking-widest">Aktiviti Semasa</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-emeraldCustom-950 mt-2 mb-4">Berita & Galeri</h2>
+                <div class="w-16 h-1 bg-goldCustom-500 mx-auto rounded-full mb-4"></div>
+                <p class="text-gray-600 text-sm sm:text-base">
+                    Sorotan program komuniti, mesyuarat tahunan, dan perkembangan terkini Koperasi Kariah An Najah Berhad.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Event 1 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 card-hover flex flex-col">
+                    <div class="h-52 overflow-hidden relative bg-emeraldCustom-900">
+                        <img src="https://placehold.co/600x400/064e3b/fcd34d?text=Mesyuarat+Agung+Tahunan" alt="Mesyuarat Agung Tahunan" onerror="this.src='https://placehold.co/600x400/064e3b/ffffff?text=MAT+Koperasi'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-goldCustom-500 text-emeraldCustom-950 text-xs font-bold shadow">
+                            Mesyuarat
+                        </span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex items-center gap-2 text-xs text-gray-500 mb-2">
+                            <i class="fa-regular fa-calendar text-emeraldCustom-700"></i> 15 Mac 2026
+                        </div>
+                        <h3 class="font-heading text-lg font-bold text-emeraldCustom-950 mb-2">Mesyuarat Agung Tahunan (MAT)</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed flex-grow">
+                            Kehadiran memberangsangkan daripada ahli koperasi bagi membincangkan laporan kewangan beraudit serta meluluskan perancangan perniagaan baharu.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Event 2 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 card-hover flex flex-col">
+                    <div class="h-52 overflow-hidden relative bg-emeraldCustom-800">
+                        <img src="https://placehold.co/600x400/047857/ffffff?text=Program+Bubur+Lambuk" alt="Program Bubur Lambuk" onerror="this.src='https://placehold.co/600x400/047857/ffffff?text=Bubur+Lambuk'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-emeraldCustom-100 text-emeraldCustom-900 text-xs font-bold shadow">
+                            Komuniti
+                        </span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex items-center gap-2 text-xs text-gray-500 mb-2">
+                            <i class="fa-regular fa-calendar text-emeraldCustom-700"></i> 22 Februari 2026
+                        </div>
+                        <h3 class="font-heading text-lg font-bold text-emeraldCustom-950 mb-2">Program Bubur Lambuk Perdana</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed flex-grow">
+                            Gotong-royong memasak dan mengagihkan lebih 500 bekas bubur lambuk kepada ahli kariah serta penduduk sekitar sempena menyambut bulan Ramadan.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Event 3 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 card-hover flex flex-col">
+                    <div class="h-52 overflow-hidden relative bg-emeraldCustom-950">
+                        <img src="https://placehold.co/600x400/065f46/fbbf24?text=Pengagihan+Dividen" alt="Pengagihan Dividen" onerror="this.src='https://placehold.co/600x400/065f46/ffffff?text=Dividen'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-goldCustom-500 text-emeraldCustom-950 text-xs font-bold shadow">
+                            Kewangan
+                        </span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex items-center gap-2 text-xs text-gray-500 mb-2">
+                            <i class="fa-regular fa-calendar text-emeraldCustom-700"></i> 10 April 2026
+                        </div>
+                        <h3 class="font-heading text-lg font-bold text-emeraldCustom-950 mb-2">Pengagihan Dividen Tahunan</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed flex-grow">
+                            Alhamdulillah, pihak koperasi telah berjaya mengumumkan dan mengkreditkan dividen tahunan yang kompetitif kepada semua ahli yang layak.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. HUBUNGI KAMI ==================== -->
+    <section id="hubungi" class="py-16 sm:py-24 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-goldCustom-600 font-bold text-xs uppercase tracking-widest">Kami Sedia Membantu</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-emeraldCustom-950 mt-2 mb-4">Hubungi Kami</h2>
+                <div class="w-16 h-1 bg-goldCustom-500 mx-auto rounded-full mb-4"></div>
+                <p class="text-gray-600 text-sm sm:text-base">
+                    Ada sebarang pertanyaan mengenai keahlian, perkhidmatan, atau kerjasama? Sila hubungi pejabat koperasi kami.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-stretch">
+                <!-- Contact Details Card -->
+                <div class="bg-gray-50 rounded-3xl p-8 border border-gray-100 flex flex-col justify-between space-y-6">
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-emeraldCustom-100 text-emeraldCustom-800 flex items-center justify-center flex-shrink-0 text-lg">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-emeraldCustom-950 text-base">Alamat Rasmi</h4>
+                                <p class="text-gray-600 text-sm mt-1 leading-relaxed">
+                                    Pejabat Koperasi Kariah An Najah Berhad,<br>
+                                    Kompleks Masjid / Surau An Najah,<br>
+                                    [Masukkan Jalan, Taman, Poskod, Bandar & Negeri]
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-emeraldCustom-100 text-emeraldCustom-800 flex items-center justify-center flex-shrink-0 text-lg">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-emeraldCustom-950 text-base">Waktu Operasi</h4>
+                                <p class="text-gray-600 text-sm mt-1">
+                                    Isnin – Jumaat: 9:00 Pagi – 5:00 Petang<br>
+                                    Sabtu: 9:00 Pagi – 1:00 Petang (Ahad & Cuti Umum: Tutup)
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-emeraldCustom-100 text-emeraldCustom-800 flex items-center justify-center flex-shrink-0 text-lg">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-emeraldCustom-950 text-base">E-mel & Telefon</h4>
+                                <p class="text-gray-600 text-sm mt-1">
+                                    E-mel: <a href="mailto:koperasiannajah@gmail.com" class="text-emeraldCustom-800 font-semibold hover:underline">koperasiannajah@gmail.com</a><br>
+                                    Telefon: <a href="tel:+60123456789" class="text-emeraldCustom-800 font-semibold hover:underline">012-345 6789</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Direct WhatsApp CTA Button -->
+                    <div class="pt-4">
+                        <a href="https://wa.me/60123456789?text=Assalamualaikum%2C%20saya%20ingin%20bertanya%20mengenai%20Koperasi%20Kariah%20An%20Najah%20Berhad." target="_blank" rel="noopener noreferrer" class="w-full py-4 px-6 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-heading font-bold text-sm sm:text-base shadow-md hover:shadow-lg transition flex items-center justify-center gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i> Hubungi Melalui WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Styled Map Placeholder -->
+                <div class="rounded-3xl overflow-hidden border border-gray-200 shadow-sm relative min-h-[340px] bg-emeraldCustom-50 flex flex-col items-center justify-center p-8 text-center">
+                    <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(#065f46 1px, transparent 1px); background-size: 20px 20px;"></div>
+                    <div class="relative z-10 max-w-sm">
+                        <div class="w-16 h-16 mx-auto rounded-2xl bg-emeraldCustom-800 text-goldCustom-400 flex items-center justify-center text-3xl shadow-md mb-4">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+                        <h4 class="font-heading font-bold text-emeraldCustom-950 text-xl mb-2">Lokasi Pejabat Koperasi</h4>
+                        <p class="text-gray-600 text-sm mb-6">
+                            Ruang ini boleh digantikan dengan kod benaman (embed) <strong>Google Maps</strong> lokasi sebenar Masjid / Surau An Najah.
+                        </p>
+                        <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white border border-emeraldCustom-300 text-emeraldCustom-900 font-bold text-xs shadow-sm hover:bg-emeraldCustom-800 hover:text-white transition">
+                            <i class="fa-solid fa-diamond-turn-right"></i> Buka di Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. FOOTER ==================== -->
+    <footer class="bg-emeraldCustom-950 text-emeraldCustom-100 border-t-4 border-goldCustom-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-lg bg-emeraldCustom-900 border border-goldCustom-500/40 flex items-center justify-center text-goldCustom-400">
+                        <i class="fa-solid fa-mosque"></i>
+                    </div>
+                    <span class="font-heading font-bold text-white text-sm sm:text-base">Koperasi Kariah An Najah Berhad</span>
+                </div>
+                <p class="text-xs sm:text-sm text-emeraldCustom-200">
+                    &copy; 2026 Koperasi Kariah An Najah Berhad | No. Pendaftaran SKM: [No. Pendaftaran] | Hak Cipta Terpelihara
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Mobile Hamburger Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMobileMenu() {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                mobileMenuIcon.classList.remove('fa-bars');
+                mobileMenuIcon.classList.add('fa-xmark');
+            } else {
+                mobileMenu.classList.add('hidden');
+                mobileMenuIcon.classList.remove('fa-xmark');
+                mobileMenuIcon.classList.add('fa-bars');
+            }
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+        // Close mobile menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (!mobileMenu.classList.contains('hidden')) {
+                    toggleMobileMenu();
+                }
+            });
+        });
+
+        // Interactive Membership Form Validation & Submission
+        const form = document.getElementById('membership-form');
+        const successBox = document.getElementById('form-success');
+        const confirmName = document.getElementById('confirm-name');
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            let isValid = true;
+
+            const fields = [
+                { id: 'fullName', check: val => val.trim().length >= 3 },
+                { id: 'icNumber', check: val => val.replace(/\D/g, '').length >= 12 },
+                { id: 'phone', check: val => val.replace(/\D/g, '').length >= 9 },
+                { id: 'email', check: val => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val.trim()) },
+                { id: 'address', check: val => val.trim().length >= 8 }
+            ];
+
+            fields.forEach(field => {
+                const input = document.getElementById(field.id);
+                const errorMsg = input.parentElement.querySelector('.error-msg');
+                if (!field.check(input.value)) {
+                    isValid = false;
+                    input.classList.add('border-red-500', 'ring-1', 'ring-red-500');
+                    errorMsg.classList.remove('hidden');
+                } else {
+                    input.classList.remove('border-red-500', 'ring-1', 'ring-red-500');
+                    errorMsg.classList.add('hidden');
+                }
+            });
+
+            if (isValid) {
+                confirmName.textContent = document.getElementById('fullName').value.trim();
+                successBox.classList.remove('hidden');
+                form.reset();
+                // Scroll smoothly to the confirmation banner
+                successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        });
+    </script>
+</body>
+</html>
